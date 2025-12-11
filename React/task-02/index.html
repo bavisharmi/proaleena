@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login + Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial;
+            background: lightblue;
+        }
+
+        /* LOGIN BOX */
+        .login-container {
+            width: 300px;
+            padding: 20px;
+            background: #fff;
+            margin: 140px auto;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 10px #333;
+        }
+
+        .login-container input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+        }
+
+        button {
+            width: 95%;
+            padding: 10px;
+            background: #0a84ff;
+            border: none;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #006fd6;
+        }
+
+        #error-msg { color: red; }
+
+        /* PORTFOLIO SECTION (Hidden by Default) */
+        #portfolio-page {
+            display: none;
+            background: #f2f2f2;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #0a84ff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        section {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 50%;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- LOGIN PAGE -->
+    <div id="login-page" class="login-container">
+        <h2>Login</h2>
+        <input type="email" id="email" placeholder="Enter Any Email">
+        <input type="password" id="password" placeholder="Enter Password">
+        <button onclick="login()">Login</button>
+        <p id="error-msg"></p>
+    </div>
+
+    <!-- PORTFOLIO PAGE -->
+    <div id="portfolio-page">
+        <header>
+            <h1>My Portfolio</h1>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+            </nav>
+        </header>
+
+        <section id="about">
+            <h2>Aleena</h2>
+            <p>Hello! I am a Web Developer who loves creating modern websites.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul style="list-style:none;">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="card">
+                <h3>Project One</h3>
+                <p>Short description of your project.</p>
+            </div>
+
+            <div class="card">
+                <h3>Project Two</h3>
+                <p>Another project description.</p>
+            </div>
+
+        </section>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        function login() {
+            let pass = document.getElementById("password").value;
+
+            if (pass === "1234") {
+                // Hide login page & show portfolio
+                document.getElementById("login-page").style.display = "none";
+                document.getElementById("portfolio-page").style.display = "block";
+            } else {
+                document.getElementById("error-msg").innerText = "Incorrect Password!";
+            }
+        }
+    </script>
+
+</body>
+</html>

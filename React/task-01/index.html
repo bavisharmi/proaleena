@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Marks Calculator</title>
+     <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">
+            <!-- Replace logo.png with your actual image file -->
+            <img src="./images.png" alt="College Logo">
+        </div>
+
+        <h1>KG College Of Arts and Science College - Marks Calculator</h1>
+
+        <label>Data Structures & Algorithms</label>
+        <input type="number" id="dsa" placeholder="Enter Marks">
+
+        <label>Web Application Development</label>
+        <input type="number" id="web" placeholder="Enter Marks">
+
+        <label>Internet of Things (IoT)</label>
+        <input type="number" id="iot" placeholder="Enter Marks">
+
+        <label>Tamil</label>
+        <input type="number" id="tamil" placeholder="Enter Marks">
+
+        <label>English</label>
+        <input type="number" id="english" placeholder="Enter Marks">
+
+        <button onclick="calculateMarks()">Calculate</button>
+
+        <div class="result">
+            <p id="total"></p>
+            <p id="percentage"></p>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

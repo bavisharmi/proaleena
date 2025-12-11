@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <!-- CSS Inside Same Page -->
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+
+        header {
+            background: #0a84ff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 15px;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+        }
+
+        section {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            width: 50%;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>Aleena</h2>
+        <p>Hello! I am a Web Developer who loves creating modern websites.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul style="list-style:none;">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>React</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="card">
+            <h3>Project One</h3>
+            <p>Short description of your project.</p>
+        </div>
+
+        <div class="card">
+            <h3>Project Two</h3>
+            <p>Another project description.</p>
+        </div>
+
+    </section>
+
+    <!-- JS Inside Same Page -->
+    <script>
+        console.log("Portfolio Loaded Successfully!");
+    </script>
+
+</body>
+</html>
